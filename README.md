@@ -16,4 +16,4 @@ Boostrap for styling
 # Getting started
 1. Clone the repository
 ```bash 
-git clone https://github.com:sirAlex36/SA-02-Code-challenge.git
+git@github.com:sirAlex36/SA-02-code-challenge-reactApp.git
